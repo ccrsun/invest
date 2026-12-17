@@ -1,0 +1,15 @@
+{
+  "trades": 8,
+  "return_pct": -0.7561620414216152,
+  "win_rate": 25.0,
+  "expectancy_r": 0.08074818408046461,
+  "profit_factor": 0.7948371399748784,
+  "max_dd_pct": -2.9377533047909576,
+  "avg_win_r": 2.9588403074616245,
+  "avg_loss_r": -0.8786158570465886,
+  "avg_plan_rr": 4.134418496599876,
+  "long_trades": 3,
+  "short_trades": 5,
+  "setup_a": 8,
+  "setup_b": 0
+}

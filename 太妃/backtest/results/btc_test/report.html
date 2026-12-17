@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BTC 回测报告</title>
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;margin:0;background:#f7faff;color:#3A4766;line-height:1.6}
+.wrap{max-width:1180px;margin:0 auto;padding:36px 24px 60px}
+h1{color:#0E1B3D;margin:0 0 6px;font-size:clamp(22px,3.4vw,32px);line-height:1.3}
+.sub{color:#5B6785;font-size:13px;margin-bottom:24px;line-height:1.7}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}
+.card{background:#fff;border:1px solid #D9E3F3;border-radius:10px;padding:14px;min-width:0}
+.card b{display:block;font-size:11px;color:#5B6785;font-weight:400}
+.card span{font-size:20px;color:#1558E8;font-family:Consolas,monospace}
+.table-wrap{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:10px}
+table{width:100%;min-width:760px;border-collapse:collapse;background:#fff;border:1px solid #D9E3F3;font-size:12px}
+th,td{padding:7px 8px;border-bottom:1px solid #EDF2FB;text-align:left;white-space:nowrap}
+th{background:#EAF1FE;color:#123A9C;font-weight:500}
+.up{color:#16A085} .dn{color:#E74C3C}
+figure{margin:18px 0;background:#fff;border:1px solid #D9E3F3;border-radius:10px;padding:8px}
+figure a{display:block}
+figure img{width:100%;height:auto;display:block;border-radius:4px}
+figcaption{font-size:11px;color:#5B6785;padding:6px 4px 2px}
+.note{font-size:12px;color:#5B6785;margin-top:20px;line-height:1.8}
+@media (max-width:720px){
+  .wrap{padding:22px 14px 42px}
+  h1{font-size:23px}
+  .sub{font-size:12px;margin-bottom:16px}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .card{padding:10px 12px}
+  .card span{font-size:17px}
+  .table-wrap{overflow:visible;border-radius:0}
+  table{min-width:0;border:none;background:transparent;font-size:12.5px}
+  thead{display:none}
+  tbody,tr,td{display:block;width:100%}
+  tr{background:#fff;border:1px solid #D9E3F3;border-radius:10px;margin-bottom:10px;padding:6px 12px}
+  td{display:flex;justify-content:space-between;gap:18px;border-bottom:1px dashed #EDF2FB;padding:6px 0;text-align:right;white-space:normal}
+  td:last-child{border-bottom:none}
+  td::before{content:attr(data-label);color:#5B6785;font-weight:400;text-align:left;flex:0 0 auto}
+  figure{padding:6px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  figure a{min-width:720px}
+  figure img{min-width:720px}
+  h2{font-size:18px !important;margin-top:22px !important}
+  .note{font-size:11.5px;line-height:1.7}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>BTCUSDT 永续 · 5 分钟回测</h1>
+<div class="sub">2026-11-16 18:55 → 2026-12-14 13:30 UTC｜顺势见位 + 区间突破失败｜最低盈亏比 1:2.0</div>
+<div class="cards">
+<div class="card"><b>交易笔数</b><span>8</span></div>
+<div class="card"><b>胜率</b><span>25.0%</span></div>
+<div class="card"><b>期望 R</b><span>+0.08</span></div>
+<div class="card"><b>最大回撤</b><span>-2.9%</span></div>
+<div class="card"><b>收益</b><span>-0.8%</span></div>
+<div class="card"><b>利润因子</b><span>0.79</span></div>
+<div class="card"><b>A / B</b><span>8 / 0</span></div>
+<div class="card"><b>多 / 空</b><span>3 / 5</span></div>
+</div>
+<div class="table-wrap">
+<table><thead><tr><th>#</th><th>入场时间</th><th>方向</th><th>方案</th><th>评级</th><th>入场</th><th>止损</th><th>目标</th><th>离场</th><th>原因</th><th>R</th></tr></thead><tbody><tr><td data-label="#">1</td><td data-label="入场时间">11-18 19:55</td><td data-label="方向">空</td><td data-label="方案">A</td><td data-label="评级">B</td><td data-label="入场">62714.95</td><td data-label="止损">62833.90</td><td data-label="目标">62250.00</td><td data-label="离场">62262.45</td><td data-label="原因">目标</td><td data-label="R" class="up">+2.15R</td></tr><tr><td data-label="#">2</td><td data-label="入场时间">11-26 02:05</td><td data-label="方向">多</td><td data-label="方案">A</td><td data-label="评级">B</td><td data-label="入场">60854.27</td><td data-label="止损">60675.72</td><td data-label="目标">61610.50</td><td data-label="离场">60663.59</td><td data-label="原因">止损</td><td data-label="R" class="dn">-1.05R</td></tr><tr><td data-label="#">3</td><td data-label="入场时间">11-29 12:40</td><td data-label="方向">空</td><td data-label="方案">A</td><td data-label="评级">A</td><td data-label="入场">58790.74</td><td data-label="止损">58968.19</td><td data-label="目标">58050.00</td><td data-label="离场">58979.98</td><td data-label="原因">止损</td><td data-label="R" class="dn">-1.05R</td></tr><tr><td data-label="#">4</td><td data-label="入场时间">11-29 19:30</td><td data-label="方向">多</td><td data-label="方案">A</td><td data-label="评级">B</td><td data-label="入场">60407.38</td><td data-label="止损">60290.74</td><td data-label="目标">60999.80</td><td data-label="离场">60278.68</td><td data-label="原因">止损</td><td data-label="R" class="dn">-1.07R</td></tr><tr><td data-label="#">5</td><td data-label="入场时间">12-04 12:00</td><td data-label="方向">空</td><td data-label="方案">A</td><td data-label="评级">B</td><td data-label="入场">51065.08</td><td data-label="止损">51321.26</td><td data-label="目标">50360.10</td><td data-label="离场">51331.52</td><td data-label="原因">止损</td><td data-label="R" class="dn">-1.03R</td></tr><tr><td data-label="#">6</td><td data-label="入场时间">12-05 00:20</td><td data-label="方向">空</td><td data-label="方案">A</td><td data-label="评级">B</td><td data-label="入场">45164.47</td><td data-label="止损">46026.27</td><td data-label="目标">41692.80</td><td data-label="离场">41701.14</td><td data-label="原因">目标</td><td data-label="R" class="up">+3.77R</td></tr><tr><td data-label="#">7</td><td data-label="入场时间">12-06 00:30</td><td data-label="方向">空</td><td data-label="方案">A</td><td data-label="评级">A</td><td data-label="入场">43220.55</td><td data-label="止损">43415.16</td><td data-label="目标">42525.60</td><td data-label="离场">43423.84</td><td data-label="原因">止损</td><td data-label="R" class="dn">-1.04R</td></tr><tr><td data-label="#">8</td><td data-label="入场时间">12-06 13:50</td><td data-label="方向">多</td><td data-label="方案">A</td><td data-label="评级">B</td><td data-label="入场">46088.72</td><td data-label="止损">45648.12</td><td data-label="目标">47318.80</td><td data-label="离场">46118.97</td><td data-label="原因">时间止损</td><td data-label="R" class="dn">-0.03R</td></tr></tbody></table>
+</div>
+<h2 style="color:#0E1B3D;margin-top:30px">逐笔标注</h2>
+<figure><a href="charts/trade_001_A_short_+3.77R.png" target="_blank" rel="noopener"><img src="charts/trade_001_A_short_+3.77R.png" loading="lazy" alt="trade_001_A_short_+3.77R.png"></a><figcaption>trade_001_A_short_+3.77R.png · 点击查看原图</figcaption></figure><figure><a href="charts/trade_002_A_short_+2.15R.png" target="_blank" rel="noopener"><img src="charts/trade_002_A_short_+2.15R.png" loading="lazy" alt="trade_002_A_short_+2.15R.png"></a><figcaption>trade_002_A_short_+2.15R.png · 点击查看原图</figcaption></figure><figure><a href="charts/trade_003_A_long_-1.07R.png" target="_blank" rel="noopener"><img src="charts/trade_003_A_long_-1.07R.png" loading="lazy" alt="trade_003_A_long_-1.07R.png"></a><figcaption>trade_003_A_long_-1.07R.png · 点击查看原图</figcaption></figure><figure><a href="charts/trade_004_A_short_-1.05R.png" target="_blank" rel="noopener"><img src="charts/trade_004_A_short_-1.05R.png" loading="lazy" alt="trade_004_A_short_-1.05R.png"></a><figcaption>trade_004_A_short_-1.05R.png · 点击查看原图</figcaption></figure><figure><a href="charts/trade_005_A_long_-1.05R.png" target="_blank" rel="noopener"><img src="charts/trade_005_A_long_-1.05R.png" loading="lazy" alt="trade_005_A_long_-1.05R.png"></a><figcaption>trade_005_A_long_-1.05R.png · 点击查看原图</figcaption></figure><figure><a href="charts/trade_006_A_short_-1.04R.png" target="_blank" rel="noopener"><img src="charts/trade_006_A_short_-1.04R.png" loading="lazy" alt="trade_006_A_short_-1.04R.png"></a><figcaption>trade_006_A_short_-1.04R.png · 点击查看原图</figcaption></figure><figure><a href="charts/trade_007_A_short_-1.03R.png" target="_blank" rel="noopener"><img src="charts/trade_007_A_short_-1.03R.png" loading="lazy" alt="trade_007_A_short_-1.03R.png"></a><figcaption>trade_007_A_short_-1.03R.png · 点击查看原图</figcaption></figure><figure><a href="charts/trade_008_A_long_-0.03R.png" target="_blank" rel="noopener"><img src="charts/trade_008_A_long_-0.03R.png" loading="lazy" alt="trade_008_A_long_-0.03R.png"></a><figcaption>trade_008_A_long_-0.03R.png · 点击查看原图</figcaption></figure>
+<div class="note">自动回测基于简化规则，仅用于验证与训练，不构成投资建议。数据源：Gate.io USDT 永续 5m。区间/见位为算法识别，可能与人工读图有差异。</div>
+</div>
+</body>
+</html>

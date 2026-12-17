@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ETH 回测报告</title>
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;margin:0;background:#f7faff;color:#3A4766;line-height:1.6}
+.wrap{max-width:1180px;margin:0 auto;padding:36px 24px 60px}
+h1{color:#0E1B3D;margin:0 0 6px;font-size:clamp(22px,3.4vw,32px);line-height:1.3}
+.sub{color:#5B6785;font-size:13px;margin-bottom:24px;line-height:1.7}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}
+.card{background:#fff;border:1px solid #D9E3F3;border-radius:10px;padding:14px;min-width:0}
+.card b{display:block;font-size:11px;color:#5B6785;font-weight:400}
+.card span{font-size:20px;color:#1558E8;font-family:Consolas,monospace}
+.table-wrap{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:10px}
+table{width:100%;min-width:760px;border-collapse:collapse;background:#fff;border:1px solid #D9E3F3;font-size:12px}
+th,td{padding:7px 8px;border-bottom:1px solid #EDF2FB;text-align:left;white-space:nowrap}
+th{background:#EAF1FE;color:#123A9C;font-weight:500}
+.up{color:#16A085} .dn{color:#E74C3C}
+figure{margin:18px 0;background:#fff;border:1px solid #D9E3F3;border-radius:10px;padding:8px}
+figure a{display:block}
+figure img{width:100%;height:auto;display:block;border-radius:4px}
+figcaption{font-size:11px;color:#5B6785;padding:6px 4px 2px}
+.note{font-size:12px;color:#5B6785;margin-top:20px;line-height:1.8}
+@media (max-width:720px){
+  .wrap{padding:22px 14px 42px}
+  h1{font-size:23px}
+  .sub{font-size:12px;margin-bottom:16px}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .card{padding:10px 12px}
+  .card span{font-size:17px}
+  .table-wrap{overflow:visible;border-radius:0}
+  table{min-width:0;border:none;background:transparent;font-size:12.5px}
+  thead{display:none}
+  tbody,tr,td{display:block;width:100%}
+  tr{background:#fff;border:1px solid #D9E3F3;border-radius:10px;margin-bottom:10px;padding:6px 12px}
+  td{display:flex;justify-content:space-between;gap:18px;border-bottom:1px dashed #EDF2FB;padding:6px 0;text-align:right;white-space:normal}
+  td:last-child{border-bottom:none}
+  td::before{content:attr(data-label);color:#5B6785;font-weight:400;text-align:left;flex:0 0 auto}
+  figure{padding:6px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  figure a{min-width:720px}
+  figure img{min-width:720px}
+  h2{font-size:18px !important;margin-top:22px !important}
+  .note{font-size:11.5px;line-height:1.7}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>ETHUSDT 永续 · 5 分钟回测</h1>
+<div class="sub">2026-11-16 18:50 → 2026-12-14 13:25 UTC｜顺势见位 + 区间突破失败｜最低盈亏比 1:2.0</div>
+<div class="cards">
+<div class="card"><b>交易笔数</b><span>4</span></div>
+<div class="card"><b>胜率</b><span>0.0%</span></div>
+<div class="card"><b>期望 R</b><span>-1.05</span></div>
+<div class="card"><b>最大回撤</b><span>-2.8%</span></div>
+<div class="card"><b>收益</b><span>-2.6%</span></div>
+<div class="card"><b>利润因子</b><span>0.00</span></div>
+<div class="card"><b>A / B</b><span>3 / 1</span></div>
+<div class="card"><b>多 / 空</b><span>3 / 1</span></div>
+</div>
+<div class="table-wrap">
+<table><thead><tr><th>#</th><th>入场时间</th><th>方向</th><th>方案</th><th>评级</th><th>入场</th><th>止损</th><th>目标</th><th>离场</th><th>原因</th><th>R</th></tr></thead><tbody><tr><td data-label="#">1</td><td data-label="入场时间">12-05 16:25</td><td data-label="方向">空</td><td data-label="方案">A</td><td data-label="评级">B</td><td data-label="入场">1286.56</td><td data-label="止损">1299.21</td><td data-label="目标">1242.63</td><td data-label="离场">1299.47</td><td data-label="原因">止损</td><td data-label="R" class="dn">-1.02R</td></tr><tr><td data-label="#">2</td><td data-label="入场时间">12-06 20:20</td><td data-label="方向">多</td><td data-label="方案">A</td><td data-label="评级">B</td><td data-label="入场">1450.75</td><td data-label="止损">1447.23</td><td data-label="目标">1463.80</td><td data-label="离场">1446.94</td><td data-label="原因">止损</td><td data-label="R" class="dn">-1.06R</td></tr><tr><td data-label="#">3</td><td data-label="入场时间">12-07 13:45</td><td data-label="方向">多</td><td data-label="方案">B</td><td data-label="评级">A</td><td data-label="入场">1456.00</td><td data-label="止损">1451.94</td><td data-label="目标">1470.47</td><td data-label="离场">1451.65</td><td data-label="原因">止损</td><td data-label="R" class="dn">-1.05R</td></tr><tr><td data-label="#">4</td><td data-label="入场时间">12-13 19:20</td><td data-label="方向">多</td><td data-label="方案">A</td><td data-label="评级">B</td><td data-label="入场">1475.02</td><td data-label="止损">1473.04</td><td data-label="目标">1486.33</td><td data-label="离场">1472.74</td><td data-label="原因">止损</td><td data-label="R" class="dn">-1.08R</td></tr></tbody></table>
+</div>
+<h2 style="color:#0E1B3D;margin-top:30px">逐笔标注</h2>
+<figure><a href="charts/trade_001_A_long_-1.08R.png" target="_blank" rel="noopener"><img src="charts/trade_001_A_long_-1.08R.png" loading="lazy" alt="trade_001_A_long_-1.08R.png"></a><figcaption>trade_001_A_long_-1.08R.png · 点击查看原图</figcaption></figure><figure><a href="charts/trade_002_A_long_-1.06R.png" target="_blank" rel="noopener"><img src="charts/trade_002_A_long_-1.06R.png" loading="lazy" alt="trade_002_A_long_-1.06R.png"></a><figcaption>trade_002_A_long_-1.06R.png · 点击查看原图</figcaption></figure><figure><a href="charts/trade_003_B_long_-1.05R.png" target="_blank" rel="noopener"><img src="charts/trade_003_B_long_-1.05R.png" loading="lazy" alt="trade_003_B_long_-1.05R.png"></a><figcaption>trade_003_B_long_-1.05R.png · 点击查看原图</figcaption></figure><figure><a href="charts/trade_004_A_short_-1.02R.png" target="_blank" rel="noopener"><img src="charts/trade_004_A_short_-1.02R.png" loading="lazy" alt="trade_004_A_short_-1.02R.png"></a><figcaption>trade_004_A_short_-1.02R.png · 点击查看原图</figcaption></figure>
+<div class="note">自动回测基于简化规则，仅用于验证与训练，不构成投资建议。数据源：Gate.io USDT 永续 5m。区间/见位为算法识别，可能与人工读图有差异。</div>
+</div>
+</body>
+</html>
